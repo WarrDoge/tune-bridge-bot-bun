@@ -1,0 +1,2 @@
+- Fix: YT opens video by default.
+- Refactor: split code to libs.
